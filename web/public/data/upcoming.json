@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "events": [
     {
       "id": "earn-MRVL-2026-12-01",
@@ -101,21 +101,21 @@
       "importance": "high"
     },
     {
+      "id": "earn-SNDK-2027-02-10",
+      "type": "earnings",
+      "ticker": "SNDK",
+      "title": "SNDK 财报",
+      "date": "2027-02-10",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.76x)",
+      "importance": "medium"
+    },
+    {
       "id": "earn-NBIS-2027-02-11",
       "type": "earnings",
       "ticker": "NBIS",
       "title": "NBIS 财报",
       "date": "2027-02-11",
       "subtitle": "盘前 · 历史次日均振 12.2% (2.33x)",
-      "importance": "medium"
-    },
-    {
-      "id": "earn-SNDK-2027-02-15",
-      "type": "earnings",
-      "ticker": "SNDK",
-      "title": "SNDK 财报",
-      "date": "2027-02-15",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.76x)",
       "importance": "medium"
     },
     {
