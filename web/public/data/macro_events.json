@@ -4557,7 +4557,7 @@
         "min": -0.0773,
         "max": 0.1571,
         "base_mean": 0.0228,
-        "base_win": 0.6683
+        "base_win": 0.6682
       },
       "6m": {
         "n": 19,
@@ -4567,7 +4567,7 @@
         "min": 0.0131,
         "max": 0.2427,
         "base_mean": 0.0462,
-        "base_win": 0.7077
+        "base_win": 0.7076
       },
       "12m": {
         "n": 19,
@@ -4577,15 +4577,15 @@
         "min": 0.0204,
         "max": 0.33,
         "base_mean": 0.0942,
-        "base_win": 0.7469
+        "base_win": 0.747
       }
     },
     "now_2026": {
-      "trading_days_since": 19.0,
-      "ret_2026": -0.0261,
-      "hist_mean_same_horizon": 0.0186,
+      "trading_days_since": 20.0,
+      "ret_2026": -0.0182,
+      "hist_mean_same_horizon": 0.0197,
       "hist_win_same_horizon": 0.7895,
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "long_series": {
       "n_completed": 19,
@@ -4840,7 +4840,7 @@
           "y1974": -8.09,
           "y2018": -1.4,
           "y2022": 3.53,
-          "y2026": null
+          "y2026": -1.82
         },
         {
           "day": 21,

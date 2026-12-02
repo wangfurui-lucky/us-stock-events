@@ -1,15 +1,6 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "events": [
-    {
-      "id": "earn-MRVL-2026-12-01",
-      "type": "earnings",
-      "ticker": "MRVL",
-      "title": "MRVL 财报",
-      "date": "2026-12-01",
-      "subtitle": "盘后 · 历史次日均振 7.4% (3.32x)",
-      "importance": "high"
-    },
     {
       "id": "nfp-2026-12-04",
       "type": "macro",
