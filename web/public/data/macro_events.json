@@ -4581,11 +4581,11 @@
       }
     },
     "now_2026": {
-      "trading_days_since": 20.0,
-      "ret_2026": -0.0182,
-      "hist_mean_same_horizon": 0.0197,
-      "hist_win_same_horizon": 0.7895,
-      "last_date": "2026-12-01"
+      "trading_days_since": 21.0,
+      "ret_2026": -0.0186,
+      "hist_mean_same_horizon": 0.0226,
+      "hist_win_same_horizon": 0.8421,
+      "last_date": "2026-12-02"
     },
     "long_series": {
       "n_completed": 19,
@@ -4852,7 +4852,7 @@
           "y1974": -7.76,
           "y2018": -1.55,
           "y2022": 3.34,
-          "y2026": null
+          "y2026": -1.86
         },
         {
           "day": 22,

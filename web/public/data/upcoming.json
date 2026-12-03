@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "events": [
     {
       "id": "nfp-2026-12-04",
@@ -52,7 +52,7 @@
       "ticker": "INTC",
       "title": "INTC 财报",
       "date": "2027-01-28",
-      "subtitle": "盘后 · 历史次日均振 7.4% (4.17x)",
+      "subtitle": "盘后 · 历史次日均振 7.4% (4.16x)",
       "importance": "medium"
     },
     {
@@ -97,7 +97,7 @@
       "ticker": "SNDK",
       "title": "SNDK 财报",
       "date": "2027-02-10",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.76x)",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.73x)",
       "importance": "medium"
     },
     {
@@ -106,7 +106,7 @@
       "ticker": "NBIS",
       "title": "NBIS 财报",
       "date": "2027-02-11",
-      "subtitle": "盘前 · 历史次日均振 12.2% (2.33x)",
+      "subtitle": "盘前 · 历史次日均振 12.2% (2.32x)",
       "importance": "medium"
     },
     {
@@ -124,7 +124,7 @@
       "ticker": "DELL",
       "title": "DELL 财报",
       "date": "2027-02-25",
-      "subtitle": "盘后 · 历史次日均振 9.2% (4.36x)",
+      "subtitle": "盘后 · 历史次日均振 9.2% (4.35x)",
       "importance": "high"
     },
     {
@@ -133,7 +133,16 @@
       "ticker": "CRWV",
       "title": "CRWV 财报",
       "date": "2027-02-25",
-      "subtitle": "盘后 · 历史次日均振 16.2% (3.24x)",
+      "subtitle": "盘后 · 历史次日均振 16.2% (3.23x)",
+      "importance": "high"
+    },
+    {
+      "id": "earn-MRVL-2027-03-04",
+      "type": "earnings",
+      "ticker": "MRVL",
+      "title": "MRVL 财报",
+      "date": "2027-03-04",
+      "subtitle": "盘后 · 历史次日均振 7.5% (3.34x)",
       "importance": "high"
     },
     {
