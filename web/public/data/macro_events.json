@@ -4540,14 +4540,14 @@
     },
     "long_stats": {
       "1m": {
-        "n": 19,
-        "mean": 0.0193,
-        "median": 0.0247,
-        "win": 0.7895,
+        "n": 20,
+        "mean": 0.0175,
+        "median": 0.0223,
+        "win": 0.75,
         "min": -0.0951,
         "max": 0.0849,
         "base_mean": 0.0076,
-        "base_win": 0.6178
+        "base_win": 0.6177
       },
       "3m": {
         "n": 19,
@@ -4567,7 +4567,7 @@
         "min": 0.0131,
         "max": 0.2427,
         "base_mean": 0.0462,
-        "base_win": 0.7076
+        "base_win": 0.7075
       },
       "12m": {
         "n": 19,
@@ -4581,11 +4581,11 @@
       }
     },
     "now_2026": {
-      "trading_days_since": 21.0,
-      "ret_2026": -0.0186,
-      "hist_mean_same_horizon": 0.0226,
-      "hist_win_same_horizon": 0.8421,
-      "last_date": "2026-12-02"
+      "trading_days_since": 22.0,
+      "ret_2026": -0.018,
+      "hist_mean_same_horizon": 0.0193,
+      "hist_win_same_horizon": 0.7895,
+      "last_date": "2026-12-03"
     },
     "long_series": {
       "n_completed": 19,
@@ -4864,7 +4864,7 @@
           "y1974": -9.51,
           "y2018": -3.84,
           "y2022": 4.12,
-          "y2026": null
+          "y2026": -1.8
         },
         {
           "day": 25,
@@ -5994,7 +5994,7 @@
         },
         {
           "year": 2026,
-          "m1": null,
+          "m1": -0.018,
           "m3": null,
           "m6": null,
           "m12": null,
