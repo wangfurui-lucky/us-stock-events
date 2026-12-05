@@ -1,15 +1,6 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "events": [
-    {
-      "id": "nfp-2026-12-04",
-      "type": "macro",
-      "macro_key": "nfp",
-      "title": "非农就业 NFP",
-      "date": "2026-12-04",
-      "subtitle": "2026-11 数据 · 当天波动 1.3x",
-      "importance": "high"
-    },
     {
       "id": "fomc-2026-12-09",
       "type": "macro",
@@ -34,7 +25,7 @@
       "ticker": "GLW",
       "title": "GLW 财报",
       "date": "2027-01-26",
-      "subtitle": "盘前 · 历史次日均振 4.5% (3.03x)",
+      "subtitle": "盘前 · 历史次日均振 4.5% (3.02x)",
       "importance": "medium"
     },
     {
@@ -52,7 +43,7 @@
       "ticker": "INTC",
       "title": "INTC 财报",
       "date": "2027-01-28",
-      "subtitle": "盘后 · 历史次日均振 7.4% (4.16x)",
+      "subtitle": "盘后 · 历史次日均振 7.4% (4.15x)",
       "importance": "medium"
     },
     {
@@ -61,7 +52,7 @@
       "ticker": "AMD",
       "title": "AMD 财报",
       "date": "2027-02-02",
-      "subtitle": "盘后 · 历史次日均振 8.8% (3.38x)",
+      "subtitle": "盘后 · 历史次日均振 8.8% (3.37x)",
       "importance": "high"
     },
     {
@@ -97,7 +88,7 @@
       "ticker": "SNDK",
       "title": "SNDK 财报",
       "date": "2027-02-10",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.76x)",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.73x)",
       "importance": "medium"
     },
     {
@@ -106,7 +97,7 @@
       "ticker": "NBIS",
       "title": "NBIS 财报",
       "date": "2027-02-11",
-      "subtitle": "盘前 · 历史次日均振 12.2% (2.33x)",
+      "subtitle": "盘前 · 历史次日均振 12.2% (2.31x)",
       "importance": "medium"
     },
     {
@@ -115,7 +106,7 @@
       "ticker": "CRCL",
       "title": "CRCL 财报",
       "date": "2027-02-24",
-      "subtitle": "盘前 · 历史次日均振 11.0% (2.55x)",
+      "subtitle": "盘前 · 历史次日均振 11.0% (2.54x)",
       "importance": "medium"
     },
     {
@@ -133,7 +124,7 @@
       "ticker": "CRWV",
       "title": "CRWV 财报",
       "date": "2027-02-25",
-      "subtitle": "盘后 · 历史次日均振 16.2% (3.24x)",
+      "subtitle": "盘后 · 历史次日均振 16.2% (3.23x)",
       "importance": "high"
     },
     {
@@ -143,6 +134,15 @@
       "title": "MRVL 财报",
       "date": "2027-03-04",
       "subtitle": "盘后 · 历史次日均振 7.3% (3.27x)",
+      "importance": "high"
+    },
+    {
+      "id": "nfp-2027-03-05",
+      "type": "macro",
+      "macro_key": "nfp",
+      "title": "非农就业 NFP",
+      "date": "2027-03-05",
+      "subtitle": "2027-02 数据 · 当天波动 1.3x",
       "importance": "high"
     },
     {
