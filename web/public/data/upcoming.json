@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-08",
   "events": [
     {
       "id": "fomc-2026-12-09",
@@ -88,7 +88,7 @@
       "ticker": "SNDK",
       "title": "SNDK 财报",
       "date": "2027-02-10",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.73x)",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.72x)",
       "importance": "medium"
     },
     {
@@ -106,7 +106,7 @@
       "ticker": "CRCL",
       "title": "CRCL 财报",
       "date": "2027-02-24",
-      "subtitle": "盘前 · 历史次日均振 11.0% (2.54x)",
+      "subtitle": "盘前 · 历史次日均振 11.0% (2.55x)",
       "importance": "medium"
     },
     {
@@ -115,7 +115,7 @@
       "ticker": "DELL",
       "title": "DELL 财报",
       "date": "2027-02-25",
-      "subtitle": "盘后 · 历史次日均振 9.2% (4.35x)",
+      "subtitle": "盘后 · 历史次日均振 9.2% (4.34x)",
       "importance": "high"
     },
     {

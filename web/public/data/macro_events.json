@@ -4581,11 +4581,11 @@
       }
     },
     "now_2026": {
-      "trading_days_since": 23.0,
-      "ret_2026": -0.0324,
-      "hist_mean_same_horizon": 0.0209,
-      "hist_win_same_horizon": 0.8421,
-      "last_date": "2026-12-04"
+      "trading_days_since": 24.0,
+      "ret_2026": -0.0423,
+      "hist_mean_same_horizon": 0.0237,
+      "hist_win_same_horizon": 0.7895,
+      "last_date": "2026-12-07"
     },
     "long_series": {
       "n_completed": 19,
