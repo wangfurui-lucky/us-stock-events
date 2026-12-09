@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08 00:16",
-  "market_data_through": "2026-12-07",
+  "generated_at": "2026-12-09 00:23",
+  "market_data_through": "2026-12-08",
   "sources": [
     {
       "name": "Yahoo Finance (yfinance)",

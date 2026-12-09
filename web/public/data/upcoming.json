@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "events": [
     {
       "id": "fomc-2026-12-09",
@@ -88,7 +88,7 @@
       "ticker": "SNDK",
       "title": "SNDK 财报",
       "date": "2027-02-10",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.72x)",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.73x)",
       "importance": "medium"
     },
     {
@@ -97,7 +97,7 @@
       "ticker": "NBIS",
       "title": "NBIS 财报",
       "date": "2027-02-11",
-      "subtitle": "盘前 · 历史次日均振 12.2% (2.31x)",
+      "subtitle": "盘前 · 历史次日均振 12.2% (2.32x)",
       "importance": "medium"
     },
     {

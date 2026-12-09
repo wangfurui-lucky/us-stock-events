@@ -3410,6 +3410,11 @@
     },
     "recent_meetings": [
       {
+        "date": "2026-12-09",
+        "decision": "hold",
+        "change_bp": 0.0
+      },
+      {
         "date": "2026-10-28",
         "decision": "hold",
         "change_bp": 0.0
@@ -3443,11 +3448,6 @@
         "date": "2026-01-28",
         "decision": "hold",
         "change_bp": 0.0
-      },
-      {
-        "date": "2025-12-10",
-        "decision": "cut",
-        "change_bp": -25.0
       }
     ]
   },
@@ -4547,7 +4547,7 @@
         "min": -0.0951,
         "max": 0.0849,
         "base_mean": 0.0076,
-        "base_win": 0.6177
+        "base_win": 0.6176
       },
       "3m": {
         "n": 19,
@@ -4567,7 +4567,7 @@
         "min": 0.0131,
         "max": 0.2427,
         "base_mean": 0.0462,
-        "base_win": 0.7075
+        "base_win": 0.7074
       },
       "12m": {
         "n": 19,
@@ -4581,11 +4581,11 @@
       }
     },
     "now_2026": {
-      "trading_days_since": 24.0,
-      "ret_2026": -0.0423,
-      "hist_mean_same_horizon": 0.0237,
+      "trading_days_since": 25.0,
+      "ret_2026": -0.0377,
+      "hist_mean_same_horizon": 0.0258,
       "hist_win_same_horizon": 0.7895,
-      "last_date": "2026-12-07"
+      "last_date": "2026-12-08"
     },
     "long_series": {
       "n_completed": 19,
@@ -4876,7 +4876,7 @@
           "y1974": -7.94,
           "y2018": -3.19,
           "y2022": 5.59,
-          "y2026": null
+          "y2026": -3.77
         },
         {
           "day": 28,
