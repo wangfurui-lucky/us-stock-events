@@ -3411,8 +3411,8 @@
     "recent_meetings": [
       {
         "date": "2026-12-09",
-        "decision": "hold",
-        "change_bp": 0.0
+        "decision": "hike",
+        "change_bp": 25.0
       },
       {
         "date": "2026-10-28",
@@ -4557,7 +4557,7 @@
         "min": -0.0773,
         "max": 0.1571,
         "base_mean": 0.0228,
-        "base_win": 0.6681
+        "base_win": 0.668
       },
       "6m": {
         "n": 19,
@@ -4581,11 +4581,11 @@
       }
     },
     "now_2026": {
-      "trading_days_since": 25.0,
-      "ret_2026": -0.0377,
-      "hist_mean_same_horizon": 0.0258,
+      "trading_days_since": 26.0,
+      "ret_2026": -0.0376,
+      "hist_mean_same_horizon": 0.0243,
       "hist_win_same_horizon": 0.7895,
-      "last_date": "2026-12-08"
+      "last_date": "2026-12-09"
     },
     "long_series": {
       "n_completed": 19,

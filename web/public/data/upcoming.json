@@ -1,15 +1,6 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "events": [
-    {
-      "id": "fomc-2026-12-09",
-      "type": "macro",
-      "macro_key": "fomc",
-      "title": "FOMC 议息",
-      "date": "2026-12-09",
-      "subtitle": "利率决议 · 按兵不动半导体 +0.65%",
-      "importance": "high"
-    },
     {
       "id": "nfp-2027-01-01",
       "type": "macro",
@@ -97,7 +88,7 @@
       "ticker": "NBIS",
       "title": "NBIS 财报",
       "date": "2027-02-11",
-      "subtitle": "盘前 · 历史次日均振 12.2% (2.32x)",
+      "subtitle": "盘前 · 历史次日均振 12.2% (2.31x)",
       "importance": "medium"
     },
     {
@@ -160,6 +151,15 @@
       "macro_key": "fomc",
       "title": "FOMC 议息",
       "date": "2027-04-28",
+      "subtitle": "利率决议 · 按兵不动半导体 +0.65%",
+      "importance": "high"
+    },
+    {
+      "id": "fomc-2027-06-09",
+      "type": "macro",
+      "macro_key": "fomc",
+      "title": "FOMC 议息",
+      "date": "2027-06-09",
       "subtitle": "利率决议 · 按兵不动半导体 +0.65%",
       "importance": "high"
     }
