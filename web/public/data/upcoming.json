@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "events": [
     {
       "id": "nfp-2027-01-01",
@@ -79,7 +79,7 @@
       "ticker": "SNDK",
       "title": "SNDK 财报",
       "date": "2027-02-10",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.72x)",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.73x)",
       "importance": "medium"
     },
     {
@@ -106,7 +106,7 @@
       "ticker": "DELL",
       "title": "DELL 财报",
       "date": "2027-02-25",
-      "subtitle": "盘后 · 历史次日均振 9.2% (4.34x)",
+      "subtitle": "盘后 · 历史次日均振 9.2% (4.33x)",
       "importance": "high"
     },
     {

@@ -3456,54 +3456,54 @@
       "^GSPC": {
         "stats": {
           "all": {
-            "n": 393,
+            "n": 394,
             "pre5_mean": 0.0028,
-            "pre5_median": 0.005,
-            "pre5_win": 0.6031,
-            "pre5_t": 2.4551,
-            "day0_mean": 0.0013,
+            "pre5_median": 0.0051,
+            "pre5_win": 0.6041,
+            "pre5_t": 2.52,
+            "day0_mean": 0.0012,
             "day0_median": 0.0018,
-            "day0_win": 0.5751,
-            "day0_t": 2.0571,
+            "day0_win": 0.5736,
+            "day0_t": 1.9915,
             "post5_mean": 0.0004,
-            "post5_median": 0.0017,
-            "post5_win": 0.5394,
-            "post5_t": 0.3397,
+            "post5_median": 0.0016,
+            "post5_win": 0.5381,
+            "post5_t": 0.2769,
             "absday0_mean": 0.0091,
-            "vol_ratio": 1.1681,
+            "vol_ratio": 1.1683,
             "base_day_mean": 0.0004,
-            "base_day_win": 0.5394,
+            "base_day_win": 0.539,
             "base_d5_mean": 0.002,
-            "base_d5_win": 0.5798
+            "base_d5_win": 0.5794
           }
         },
         "curves": {
           "all": {
-            "n": 393,
+            "n": 394,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": -0.203,
+                "mean": -0.206,
                 "median": -0.464
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": -0.148,
-                "median": -0.249
+                "mean": -0.149,
+                "median": -0.256
               },
               {
                 "day": -3,
                 "label": "T-3",
                 "mean": -0.097,
-                "median": -0.219
+                "median": -0.217
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": 0.064,
-                "median": -0.048
+                "mean": 0.063,
+                "median": -0.049
               },
               {
                 "day": -1,
@@ -3514,38 +3514,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": 0.126,
-                "median": 0.18
+                "mean": 0.122,
+                "median": 0.176
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": 0.129,
-                "median": 0.303
+                "mean": 0.122,
+                "median": 0.29
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.114,
-                "median": 0.194
+                "mean": 0.108,
+                "median": 0.191
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 0.08,
+                "mean": 0.075,
                 "median": 0.301
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 0.12,
-                "median": 0.39
+                "mean": 0.107,
+                "median": 0.388
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": 0.167,
-                "median": 0.442
+                "mean": 0.155,
+                "median": 0.437
               }
             ]
           }
@@ -3554,54 +3554,54 @@
       "^NDX": {
         "stats": {
           "all": {
-            "n": 393,
-            "pre5_mean": 0.0029,
+            "n": 394,
+            "pre5_mean": 0.003,
             "pre5_median": 0.0045,
-            "pre5_win": 0.5751,
-            "pre5_t": 1.7889,
-            "day0_mean": 0.0018,
+            "pre5_win": 0.5761,
+            "pre5_t": 1.8756,
+            "day0_mean": 0.0017,
             "day0_median": 0.0019,
-            "day0_win": 0.57,
-            "day0_t": 1.9095,
+            "day0_win": 0.5685,
+            "day0_t": 1.8328,
             "post5_mean": 0.0023,
-            "post5_median": 0.0033,
-            "post5_win": 0.5547,
-            "post5_t": 1.2488,
+            "post5_median": 0.0031,
+            "post5_win": 0.5533,
+            "post5_t": 1.2185,
             "absday0_mean": 0.0133,
-            "vol_ratio": 1.1402,
+            "vol_ratio": 1.141,
             "base_day_mean": 0.0007,
-            "base_day_win": 0.5474,
+            "base_day_win": 0.5471,
             "base_d5_mean": 0.0032,
-            "base_d5_win": 0.577
+            "base_d5_win": 0.5767
           }
         },
         "curves": {
           "all": {
-            "n": 393,
+            "n": 394,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": -0.186,
+                "mean": -0.193,
                 "median": -0.261
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": -0.171,
-                "median": -0.163
+                "mean": -0.176,
+                "median": -0.174
               },
               {
                 "day": -3,
                 "label": "T-3",
                 "mean": -0.175,
-                "median": -0.166
+                "median": -0.177
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": 0.054,
-                "median": -0.127
+                "mean": 0.052,
+                "median": -0.129
               },
               {
                 "day": -1,
@@ -3612,38 +3612,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": 0.176,
-                "median": 0.192
+                "mean": 0.169,
+                "median": 0.191
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": 0.234,
-                "median": 0.411
+                "mean": 0.223,
+                "median": 0.409
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.196,
-                "median": 0.349
+                "mean": 0.188,
+                "median": 0.344
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 0.278,
-                "median": 0.601
+                "mean": 0.27,
+                "median": 0.591
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 0.378,
-                "median": 0.745
+                "mean": 0.362,
+                "median": 0.741
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": 0.401,
-                "median": 0.613
+                "mean": 0.388,
+                "median": 0.607
               }
             ]
           }
@@ -3652,53 +3652,53 @@
       "^SOX": {
         "stats": {
           "all": {
-            "n": 389,
-            "pre5_mean": 0.0039,
-            "pre5_median": 0.005,
-            "pre5_win": 0.5501,
-            "pre5_t": 1.5991,
-            "day0_mean": 0.0036,
-            "day0_median": 0.0047,
-            "day0_win": 0.5835,
-            "day0_t": 2.7614,
-            "post5_mean": 0.0031,
-            "post5_median": 0.0024,
-            "post5_win": 0.5193,
-            "post5_t": 1.1515,
-            "absday0_mean": 0.019,
-            "vol_ratio": 1.109,
+            "n": 390,
+            "pre5_mean": 0.0042,
+            "pre5_median": 0.0051,
+            "pre5_win": 0.5513,
+            "pre5_t": 1.7295,
+            "day0_mean": 0.0034,
+            "day0_median": 0.0046,
+            "day0_win": 0.5821,
+            "day0_t": 2.6125,
+            "post5_mean": 0.003,
+            "post5_median": 0.002,
+            "post5_win": 0.5179,
+            "post5_t": 1.1313,
+            "absday0_mean": 0.0191,
+            "vol_ratio": 1.1117,
             "base_day_mean": 0.0008,
-            "base_day_win": 0.5234,
+            "base_day_win": 0.5233,
             "base_d5_mean": 0.004,
-            "base_d5_win": 0.5463
+            "base_d5_win": 0.546
           }
         },
         "curves": {
           "all": {
-            "n": 389,
+            "n": 390,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": -0.161,
-                "median": -0.354
+                "mean": -0.181,
+                "median": -0.356
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": -0.175,
-                "median": -0.28
+                "mean": -0.189,
+                "median": -0.282
               },
               {
                 "day": -3,
                 "label": "T-3",
-                "mean": -0.219,
-                "median": -0.37
+                "mean": -0.222,
+                "median": -0.384
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": 0.096,
+                "mean": 0.086,
                 "median": -0.113
               },
               {
@@ -3710,38 +3710,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": 0.361,
-                "median": 0.465
+                "mean": 0.343,
+                "median": 0.463
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": 0.454,
-                "median": 0.615
+                "mean": 0.427,
+                "median": 0.613
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.369,
-                "median": 0.405
+                "mean": 0.34,
+                "median": 0.374
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 0.525,
-                "median": 0.868
+                "mean": 0.504,
+                "median": 0.865
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 0.647,
-                "median": 0.802
+                "mean": 0.614,
+                "median": 0.772
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": 0.66,
-                "median": 0.727
+                "mean": 0.637,
+                "median": 0.726
               }
             ]
           }
@@ -3750,21 +3750,21 @@
       "^VIX": {
         "stats": {
           "all": {
-            "n": 393,
-            "pre5_mean": 0.0223,
-            "pre5_median": 0.0041,
-            "pre5_win": 0.5115,
-            "pre5_t": 3.1363,
-            "day0_mean": -0.0142,
-            "day0_median": -0.0259,
-            "day0_win": 0.313,
-            "day0_t": -3.4111,
-            "post5_mean": 0.0127,
+            "n": 394,
+            "pre5_mean": 0.0215,
+            "pre5_median": 0.0038,
+            "pre5_win": 0.5102,
+            "pre5_t": 3.0039,
+            "day0_mean": -0.0137,
+            "day0_median": -0.0258,
+            "day0_win": 0.3147,
+            "day0_t": -3.2827,
+            "post5_mean": 0.0128,
             "post5_median": -0.008,
-            "post5_win": 0.4606,
-            "post5_t": 1.7022,
-            "absday0_mean": 0.0597,
-            "vol_ratio": 1.198,
+            "post5_win": 0.4619,
+            "post5_t": 1.7267,
+            "absday0_mean": 0.06,
+            "vol_ratio": 1.2005,
             "base_day_mean": 0.0025,
             "base_day_win": 0.4634,
             "base_d5_mean": 0.0099,
@@ -3773,31 +3773,31 @@
         },
         "curves": {
           "all": {
-            "n": 393,
+            "n": 394,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": -0.998,
-                "median": -1.175
+                "mean": -0.922,
+                "median": -1.043
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": 0.398,
-                "median": -0.068
+                "mean": 0.445,
+                "median": -0.0
               },
               {
                 "day": -3,
                 "label": "T-3",
-                "mean": 0.585,
-                "median": 0.641
+                "mean": 0.595,
+                "median": 0.662
               },
               {
                 "day": -2,
                 "label": "T-2",
                 "mean": -0.469,
-                "median": 0.44
+                "median": 0.432
               },
               {
                 "day": -1,
@@ -3808,38 +3808,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": -1.415,
-                "median": -2.591
+                "mean": -1.367,
+                "median": -2.583
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": 1.102,
-                "median": -0.942
+                "mean": 1.165,
+                "median": -0.915
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.826,
-                "median": -0.614
+                "mean": 0.87,
+                "median": -0.543
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 0.522,
-                "median": -1.118
+                "mean": 0.551,
+                "median": -1.059
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 0.932,
-                "median": -1.613
+                "mean": 1.036,
+                "median": -1.542
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": -0.381,
-                "median": -2.491
+                "mean": -0.315,
+                "median": -2.457
               }
             ]
           }
@@ -3850,54 +3850,54 @@
       "^GSPC": {
         "stats": {
           "all": {
-            "n": 58,
-            "pre5_mean": 0.0012,
-            "pre5_median": 0.0029,
-            "pre5_win": 0.5862,
-            "pre5_t": 0.392,
-            "day0_mean": -0.0006,
+            "n": 59,
+            "pre5_mean": 0.0017,
+            "pre5_median": 0.0031,
+            "pre5_win": 0.5932,
+            "pre5_t": 0.5625,
+            "day0_mean": -0.0009,
             "day0_median": 0.0018,
-            "day0_win": 0.5517,
-            "day0_t": -0.3524,
-            "post5_mean": 0.0067,
-            "post5_median": 0.0055,
-            "post5_win": 0.569,
-            "post5_t": 2.2476,
-            "absday0_mean": 0.0098,
-            "vol_ratio": 1.2768,
+            "day0_win": 0.5424,
+            "day0_t": -0.4896,
+            "post5_mean": 0.006,
+            "post5_median": 0.0045,
+            "post5_win": 0.5593,
+            "post5_t": 2.0159,
+            "absday0_mean": 0.0099,
+            "vol_ratio": 1.2752,
             "base_day_mean": 0.0004,
-            "base_day_win": 0.5297,
-            "base_d5_mean": 0.0022,
-            "base_d5_win": 0.5745
+            "base_day_win": 0.5272,
+            "base_d5_mean": 0.0021,
+            "base_d5_win": 0.5721
           }
         },
         "curves": {
           "all": {
-            "n": 58,
+            "n": 59,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": 0.117,
-                "median": 0.151
+                "mean": 0.09,
+                "median": 0.105
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": 0.269,
-                "median": 0.376
+                "mean": 0.25,
+                "median": 0.31
               },
               {
                 "day": -3,
                 "label": "T-3",
-                "mean": 0.18,
-                "median": 0.245
+                "mean": 0.176,
+                "median": 0.155
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": 0.351,
-                "median": 0.172
+                "mean": 0.344,
+                "median": 0.168
               },
               {
                 "day": -1,
@@ -3908,38 +3908,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": -0.063,
-                "median": 0.181
+                "mean": -0.087,
+                "median": 0.18
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": -0.151,
-                "median": 0.068
+                "mean": -0.191,
+                "median": 0.041
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": -0.004,
-                "median": 0.302
+                "mean": -0.038,
+                "median": 0.276
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 0.373,
-                "median": 0.809
+                "mean": 0.332,
+                "median": 0.771
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 0.502,
-                "median": 0.884
+                "mean": 0.411,
+                "median": 0.858
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": 0.602,
-                "median": 0.978
+                "mean": 0.514,
+                "median": 0.973
               }
             ]
           }
@@ -3948,54 +3948,54 @@
       "^NDX": {
         "stats": {
           "all": {
-            "n": 58,
-            "pre5_mean": 0.0022,
-            "pre5_median": 0.0045,
-            "pre5_win": 0.5862,
-            "pre5_t": 0.4869,
-            "day0_mean": -0.0012,
+            "n": 59,
+            "pre5_mean": 0.0032,
+            "pre5_median": 0.0047,
+            "pre5_win": 0.5932,
+            "pre5_t": 0.7005,
+            "day0_mean": -0.0017,
             "day0_median": 0.0015,
-            "day0_win": 0.5517,
-            "day0_t": -0.5299,
-            "post5_mean": 0.01,
-            "post5_median": 0.005,
-            "post5_win": 0.5862,
-            "post5_t": 2.5065,
-            "absday0_mean": 0.0138,
-            "vol_ratio": 1.2753,
+            "day0_win": 0.5424,
+            "day0_t": -0.7089,
+            "post5_mean": 0.0095,
+            "post5_median": 0.0039,
+            "post5_win": 0.5763,
+            "post5_t": 2.3915,
+            "absday0_mean": 0.014,
+            "vol_ratio": 1.2771,
             "base_day_mean": 0.0006,
-            "base_day_win": 0.5462,
-            "base_d5_mean": 0.0028,
-            "base_d5_win": 0.5695
+            "base_day_win": 0.5443,
+            "base_d5_mean": 0.0027,
+            "base_d5_win": 0.5672
           }
         },
         "curves": {
           "all": {
-            "n": 58,
+            "n": 59,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": 0.09,
-                "median": 0.03
+                "mean": 0.034,
+                "median": 0.027
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": 0.295,
-                "median": 0.626
+                "mean": 0.257,
+                "median": 0.595
               },
               {
                 "day": -3,
                 "label": "T-3",
-                "mean": 0.23,
-                "median": 0.225
+                "mean": 0.221,
+                "median": 0.164
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": 0.453,
-                "median": 0.149
+                "mean": 0.43,
+                "median": 0.123
               },
               {
                 "day": -1,
@@ -4006,38 +4006,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": -0.124,
-                "median": 0.15
+                "mean": -0.166,
+                "median": 0.147
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": -0.128,
-                "median": 0.139
+                "mean": -0.197,
+                "median": 0.086
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.034,
-                "median": 0.383
+                "mean": -0.023,
+                "median": 0.267
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 0.572,
-                "median": 0.993
+                "mean": 0.516,
+                "median": 0.985
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 0.775,
-                "median": 0.953
+                "mean": 0.662,
+                "median": 0.887
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": 0.874,
-                "median": 1.32
+                "mean": 0.78,
+                "median": 1.251
               }
             ]
           }
@@ -4046,54 +4046,54 @@
       "^SOX": {
         "stats": {
           "all": {
-            "n": 58,
-            "pre5_mean": -0.0039,
-            "pre5_median": -0.0053,
-            "pre5_win": 0.4483,
-            "pre5_t": -0.5134,
-            "day0_mean": -0.0006,
-            "day0_median": 0.005,
-            "day0_win": 0.569,
-            "day0_t": -0.1423,
-            "post5_mean": 0.0192,
-            "post5_median": 0.0185,
-            "post5_win": 0.6552,
-            "post5_t": 2.8969,
-            "absday0_mean": 0.0248,
-            "vol_ratio": 1.3291,
+            "n": 59,
+            "pre5_mean": -0.0014,
+            "pre5_median": -0.0041,
+            "pre5_win": 0.4576,
+            "pre5_t": -0.1831,
+            "day0_mean": -0.0017,
+            "day0_median": 0.0047,
+            "day0_win": 0.5593,
+            "day0_t": -0.3876,
+            "post5_mean": 0.0185,
+            "post5_median": 0.0176,
+            "post5_win": 0.6441,
+            "post5_t": 2.8279,
+            "absday0_mean": 0.0255,
+            "vol_ratio": 1.3368,
             "base_day_mean": 0.0011,
-            "base_day_win": 0.5421,
-            "base_d5_mean": 0.0053,
-            "base_d5_win": 0.5464
+            "base_day_win": 0.541,
+            "base_d5_mean": 0.0052,
+            "base_d5_win": 0.5444
           }
         },
         "curves": {
           "all": {
-            "n": 58,
+            "n": 59,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": 0.707,
-                "median": 0.988
+                "mean": 0.557,
+                "median": 0.95
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": 0.742,
-                "median": 1.17
+                "mean": 0.634,
+                "median": 1.11
               },
               {
                 "day": -3,
                 "label": "T-3",
-                "mean": 0.655,
-                "median": 0.269
+                "mean": 0.623,
+                "median": 0.189
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": 1.001,
-                "median": 0.531
+                "mean": 0.92,
+                "median": 0.527
               },
               {
                 "day": -1,
@@ -4104,38 +4104,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": -0.061,
-                "median": 0.504
+                "mean": -0.168,
+                "median": 0.465
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": 0.297,
-                "median": 0.451
+                "mean": 0.121,
+                "median": 0.35
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.512,
-                "median": 0.546
+                "mean": 0.322,
+                "median": 0.538
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": 1.386,
-                "median": 1.538
+                "mean": 1.232,
+                "median": 1.227
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": 1.864,
-                "median": 1.976
+                "mean": 1.627,
+                "median": 1.733
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": 1.848,
-                "median": 2.103
+                "mean": 1.675,
+                "median": 2.022
               }
             ]
           }
@@ -4144,54 +4144,54 @@
       "^VIX": {
         "stats": {
           "all": {
-            "n": 58,
-            "pre5_mean": 0.0514,
-            "pre5_median": 0.0089,
-            "pre5_win": 0.5345,
-            "pre5_t": 2.2365,
-            "day0_mean": 0.0079,
-            "day0_median": -0.0276,
-            "day0_win": 0.3276,
-            "day0_t": 0.5195,
-            "post5_mean": -0.0359,
-            "post5_median": -0.0364,
-            "post5_win": 0.3448,
-            "post5_t": -2.196,
-            "absday0_mean": 0.0715,
-            "vol_ratio": 1.3359,
+            "n": 59,
+            "pre5_mean": 0.0453,
+            "pre5_median": 0.007,
+            "pre5_win": 0.5254,
+            "pre5_t": 1.9331,
+            "day0_mean": 0.0107,
+            "day0_median": -0.0265,
+            "day0_win": 0.339,
+            "day0_t": 0.7046,
+            "post5_mean": -0.0341,
+            "post5_median": -0.0344,
+            "post5_win": 0.3559,
+            "post5_t": -2.1056,
+            "absday0_mean": 0.0732,
+            "vol_ratio": 1.3467,
             "base_day_mean": 0.0032,
-            "base_day_win": 0.4407,
-            "base_d5_mean": 0.0122,
-            "base_d5_win": 0.4645
+            "base_day_win": 0.4408,
+            "base_d5_mean": 0.0123,
+            "base_d5_win": 0.4642
           }
         },
         "curves": {
           "all": {
-            "n": 58,
+            "n": 59,
             "points": [
               {
                 "day": -5,
                 "label": "T-5",
-                "mean": -3.553,
-                "median": -0.851
+                "mean": -3.002,
+                "median": -0.527
               },
               {
                 "day": -4,
                 "label": "T-4",
-                "mean": -2.871,
-                "median": -1.427
+                "mean": -2.501,
+                "median": -1.376
               },
               {
                 "day": -3,
                 "label": "T-3",
-                "mean": -1.388,
-                "median": -1.183
+                "mean": -1.291,
+                "median": -0.758
               },
               {
                 "day": -2,
                 "label": "T-2",
-                "mean": -2.764,
-                "median": 0.046
+                "mean": -2.725,
+                "median": -0.305
               },
               {
                 "day": -1,
@@ -4202,38 +4202,38 @@
               {
                 "day": 0,
                 "label": "T0",
-                "mean": 0.789,
-                "median": -2.757
+                "mean": 1.07,
+                "median": -2.652
               },
               {
                 "day": 1,
                 "label": "T+1",
-                "mean": 3.02,
-                "median": 0.005
+                "mean": 3.409,
+                "median": 0.345
               },
               {
                 "day": 2,
                 "label": "T+2",
-                "mean": 0.804,
-                "median": 0.033
+                "mean": 1.1,
+                "median": 0.44
               },
               {
                 "day": 3,
                 "label": "T+3",
-                "mean": -2.119,
-                "median": -3.312
+                "mean": -1.875,
+                "median": -3.261
               },
               {
                 "day": 4,
                 "label": "T+4",
-                "mean": -2.383,
-                "median": -2.535
+                "mean": -1.629,
+                "median": -2.489
               },
               {
                 "day": 5,
                 "label": "T+5",
-                "mean": -3.425,
-                "median": -5.042
+                "mean": -2.928,
+                "median": -4.71
               }
             ]
           }
@@ -4547,7 +4547,7 @@
         "min": -0.0951,
         "max": 0.0849,
         "base_mean": 0.0076,
-        "base_win": 0.6176
+        "base_win": 0.6175
       },
       "3m": {
         "n": 19,
@@ -4567,7 +4567,7 @@
         "min": 0.0131,
         "max": 0.2427,
         "base_mean": 0.0462,
-        "base_win": 0.7074
+        "base_win": 0.7073
       },
       "12m": {
         "n": 19,
@@ -4577,15 +4577,15 @@
         "min": 0.0204,
         "max": 0.33,
         "base_mean": 0.0942,
-        "base_win": 0.747
+        "base_win": 0.7471
       }
     },
     "now_2026": {
-      "trading_days_since": 27.0,
-      "ret_2026": -0.0656,
-      "hist_mean_same_horizon": 0.0199,
+      "trading_days_since": 28.0,
+      "ret_2026": -0.063,
+      "hist_mean_same_horizon": 0.0176,
       "hist_win_same_horizon": 0.7368,
-      "last_date": "2026-12-10"
+      "last_date": "2026-12-11"
     },
     "long_series": {
       "n_completed": 19,
@@ -4888,7 +4888,7 @@
           "y1974": -8.22,
           "y2018": -7.03,
           "y2022": 1.2,
-          "y2026": null
+          "y2026": -6.3
         },
         {
           "day": 31,
