@@ -4567,7 +4567,7 @@
         "min": 0.0131,
         "max": 0.2427,
         "base_mean": 0.0462,
-        "base_win": 0.7072
+        "base_win": 0.7071
       },
       "12m": {
         "n": 19,
@@ -4581,11 +4581,11 @@
       }
     },
     "now_2026": {
-      "trading_days_since": 32.0,
-      "ret_2026": -0.0457,
-      "hist_mean_same_horizon": 0.0191,
-      "hist_win_same_horizon": 0.6842,
-      "last_date": "2026-12-17"
+      "trading_days_since": 33.0,
+      "ret_2026": -0.0318,
+      "hist_mean_same_horizon": 0.0193,
+      "hist_win_same_horizon": 0.7895,
+      "last_date": "2026-12-18"
     },
     "long_series": {
       "n_completed": 19,

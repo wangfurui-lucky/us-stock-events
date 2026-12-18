@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "events": [
     {
       "id": "nfp-2027-01-01",
@@ -11,15 +11,6 @@
       "importance": "high"
     },
     {
-      "id": "earn-GLW-2027-01-26",
-      "type": "earnings",
-      "ticker": "GLW",
-      "title": "GLW 财报",
-      "date": "2027-01-26",
-      "subtitle": "盘前 · 历史次日均振 4.6% (2.88x)",
-      "importance": "medium"
-    },
-    {
       "id": "fomc-2027-01-27",
       "type": "macro",
       "macro_key": "fomc",
@@ -27,6 +18,15 @@
       "date": "2027-01-27",
       "subtitle": "利率决议 · 按兵不动半导体 +0.65%",
       "importance": "high"
+    },
+    {
+      "id": "earn-GLW-2027-01-27",
+      "type": "earnings",
+      "ticker": "GLW",
+      "title": "GLW 财报",
+      "date": "2027-01-27",
+      "subtitle": "盘前 · 历史次日均振 4.6% (2.88x)",
+      "importance": "medium"
     },
     {
       "id": "earn-INTC-2027-01-28",
