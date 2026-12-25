@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "events": [
     {
       "id": "nfp-2027-01-01",
@@ -79,7 +79,7 @@
       "ticker": "SNDK",
       "title": "SNDK 财报",
       "date": "2027-02-10",
-      "subtitle": "盘后 · 历史次日均振 8.6% (1.73x)",
+      "subtitle": "盘后 · 历史次日均振 8.6% (1.74x)",
       "importance": "medium"
     },
     {
@@ -97,7 +97,7 @@
       "ticker": "CRCL",
       "title": "CRCL 财报",
       "date": "2027-02-24",
-      "subtitle": "盘前 · 历史次日均振 11.0% (2.56x)",
+      "subtitle": "盘前 · 历史次日均振 11.0% (2.57x)",
       "importance": "medium"
     },
     {
