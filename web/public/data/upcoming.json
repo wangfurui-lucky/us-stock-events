@@ -1,15 +1,6 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "events": [
-    {
-      "id": "nfp-2027-01-01",
-      "type": "macro",
-      "macro_key": "nfp",
-      "title": "非农就业 NFP",
-      "date": "2027-01-01",
-      "subtitle": "2026-12 数据 · 当天波动 1.3x",
-      "importance": "high"
-    },
     {
       "id": "fomc-2027-01-27",
       "type": "macro",
@@ -143,6 +134,15 @@
       "title": "FOMC 议息",
       "date": "2027-03-17",
       "subtitle": "利率决议 · 按兵不动半导体 +0.65%",
+      "importance": "high"
+    },
+    {
+      "id": "nfp-2027-04-02",
+      "type": "macro",
+      "macro_key": "nfp",
+      "title": "非农就业 NFP",
+      "date": "2027-04-02",
+      "subtitle": "2027-03 数据 · 当天波动 1.3x",
       "importance": "high"
     },
     {
